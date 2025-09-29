@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroScan - Brain Tumor Detection System</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2><i class="fas fa-brain"></i> NeuroScan</h2>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#scanner" class="nav-link">Brain Scanner</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#prevention" class="nav-link">Prevention</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link login-btn" onclick="openModal('loginModal')">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link register-btn" onclick="openModal('registerModal')">Register</a>
+                    </li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Advanced Brain Tumor Detection</h1>
+                <p>Utilizing cutting-edge AI technology to provide accurate and fast brain tumor diagnosis from MRI scans. Our system can detect Glioma, Meningioma, Pituitary tumors, and normal brain tissue.</p>
+                <div class="hero-buttons">
+                    <a href="#scanner" class="btn btn-primary">Start Scanning</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="brain-animation">
+                    <i class="fas fa-brain"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="stats-section">
+            <div class="stat-card">
+                <h3>95%+</h3>
+                <p>Accuracy Rate</p>
+            </div>
+            <div class="stat-card">
+                <h3>4</h3>
+                <p>Tumor Types</p>
+            </div>
+            <div class="stat-card">
+                <h3>24/7</h3>
+                <p>Available</p>
+            </div>
+            <div class="stat-card">
+                <h3>1000+</h3>
+                <p>Scans Processed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About NeuroScan</h2>
+                <p>Revolutionary AI-powered brain tumor detection system</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>What We Do</h3>
+                    <p>NeuroScan is an advanced artificial intelligence system designed to assist medical professionals in the early detection and classification of brain tumors. Our system analyzes MRI scans using deep learning algorithms to identify:</p>
+                    
+                    <div class="tumor-types">
+                        <div class="tumor-type">
+                            <i class="fas fa-dot-circle"></i>
+                            <div>
+                                <h4>Glioma</h4>
+                                <p>Most common type of brain tumor originating from glial cells</p>
+                            </div>
+                        </div>
+                        <div class="tumor-type">
+                            <i class="fas fa-dot-circle"></i>
+                            <div>
+                                <h4>Meningioma</h4>
+                                <p>Tumors that develop from the meninges surrounding the brain</p>
+                            </div>
+                        </div>
+                        <div class="tumor-type">
+                            <i class="fas fa-dot-circle"></i>
+                            <div>
+                                <h4>Pituitary Adenoma</h4>
+                                <p>Tumors in the pituitary gland affecting hormone production</p>
+                            </div>
+                        </div>
+                        <div class="tumor-type">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Normal Brain Tissue</h4>
+                                <p>Healthy brain tissue with no signs of tumors</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-features">
+                    <h3>Key Features</h3>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-bolt"></i>
+                            <h4>Fast Analysis</h4>
+                            <p>Get results in seconds, not hours</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>High Accuracy</h4>
+                            <p>95%+ accuracy rate with our trained model</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-user-md"></i>
+                            <h4>Medical Support</h4>
+                            <p>Designed to assist medical professionals</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h4>Easy to Use</h4>
+                            <p>Simple upload and instant analysis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brain Scanner Section -->
+    <section id="scanner" class="scanner">
+        <div class="container">
+            <div class="section-header">
+                <h2>Brain Tumor Scanner</h2>
+                <p>Upload your MRI scan for instant AI-powered analysis</p>
+            </div>
+            
+            <div class="scanner-content">
+                <div class="upload-section">
+                    <div class="upload-area" id="uploadArea">
+                        <div class="upload-icon">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                        </div>
+                        <h3>Upload MRI Scan</h3>
+                        <p>Drag & drop your MRI image or click to browse</p>
+                        <input type="file" id="imageInput" accept="image/*" multiple>
+                        <div class="upload-buttons">
+                            <button class="btn btn-primary" onclick="document.getElementById('imageInput').click()">
+                                <i class="fas fa-folder-open"></i> Choose from Gallery
+                            </button>
+                            <button class="btn btn-secondary" onclick="openCamera()">
+                                <i class="fas fa-camera"></i> Use Camera
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="preview-section" id="previewSection" style="display: none;">
+                        <div class="image-preview">
+                            <img id="previewImage" src="" alt="Preview">
+                            <button class="remove-btn" onclick="removeImage()">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <button class="btn btn-primary analyze-btn" onclick="analyzeImage()">
+                            <i class="fas fa-search"></i> Analyze Image
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="results-section" id="resultsSection" style="display: none;">
+                    <div class="loading" id="loadingSpinner">
+                        <div class="spinner"></div>
+                        <p>Analyzing your MRI scan...</p>
+                    </div>
+                    
+                    <div class="results" id="results" style="display: none;">
+                        <h3>Analysis Results</h3>
+                        <div class="result-card">
+                            <div class="result-header">
+                                <span class="result-type" id="resultType">Glioma</span>
+                                <span class="confidence" id="confidence">95.2%</span>
+                            </div>
+                            <div class="result-description" id="resultDescription">
+                                Glioma detected with high confidence. Please consult with a medical professional for further evaluation.
+                            </div>
+                            <div class="result-actions">
+                                <button class="btn btn-primary" onclick="downloadReport()">
+                                    <i class="fas fa-download"></i> Download Report
+                                </button>
+                                <button class="btn btn-secondary" onclick="resetScanner()">
+                                    <i class="fas fa-redo"></i> Scan Another
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="disclaimer">
+                            <p><strong>Medical Disclaimer:</strong> This tool is for educational and research purposes only. Results should not be used as a substitute for professional medical diagnosis. Always consult with qualified healthcare professionals.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prevention Tips Section -->
+    <section id="prevention" class="prevention">
+        <div class="container">
+            <div class="section-header">
+                <h2>Brain Tumor Prevention Tips</h2>
+                <p>Evidence-based guidelines for reducing brain tumor risk</p>
+            </div>
+            
+            <div class="prevention-grid">
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-radiation"></i>
+                    </div>
+                    <h3>Limit Radiation Exposure</h3>
+                    <ul>
+                        <li>Avoid unnecessary medical imaging scans</li>
+                        <li>Use hands-free devices for mobile phones</li>
+                        <li>Limit exposure to ionizing radiation</li>
+                        <li>Follow safety protocols in radiation environments</li>
+                    </ul>
+                </div>
+                
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Healthy Diet & Lifestyle</h3>
+                    <ul>
+                        <li>Eat antioxidant-rich foods (berries, vegetables)</li>
+                        <li>Maintain a balanced diet with omega-3 fatty acids</li>
+                        <li>Stay hydrated and limit processed foods</li>
+                        <li>Maintain a healthy weight</li>
+                    </ul>
+                </div>
+                
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Regular Exercise</h3>
+                    <ul>
+                        <li>Engage in moderate exercise 150 minutes/week</li>
+                        <li>Include both cardio and strength training</li>
+                        <li>Exercise boosts immune system function</li>
+                        <li>Helps maintain overall brain health</li>
+                    </ul>
+                </div>
+                
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-ban"></i>
+                    </div>
+                    <h3>Avoid Risk Factors</h3>
+                    <ul>
+                        <li>Don't smoke or use tobacco products</li>
+                        <li>Limit alcohol consumption</li>
+                        <li>Avoid exposure to harmful chemicals</li>
+                        <li>Use protective equipment in hazardous environments</li>
+                    </ul>
+                </div>
+                
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>Quality Sleep</h3>
+                    <ul>
+                        <li>Get 7-9 hours of quality sleep nightly</li>
+                        <li>Maintain consistent sleep schedule</li>
+                        <li>Create a conducive sleep environment</li>
+                        <li>Avoid screens before bedtime</li>
+                    </ul>
+                </div>
+                
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Regular Check-ups</h3>
+                    <ul>
+                        <li>Schedule regular medical examinations</li>
+                        <li>Report persistent headaches to your doctor</li>
+                        <li>Monitor family history of brain tumors</li>
+                        <li>Stay informed about genetic risk factors</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="warning-signs">
+                <h3>Warning Signs to Watch For</h3>
+                <div class="warning-grid">
+                    <div class="warning-item">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <span>Persistent or worsening headaches</span>
+                    </div>
+                    <div class="warning-item">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <span>Seizures, especially new onset</span>
+                    </div>
+                    <div class="warning-item">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <span>Vision or hearing problems</span>
+                    </div>
+                    <div class="warning-item">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <span>Memory or cognitive changes</span>
+                    </div>
+                    <div class="warning-item">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <span>Balance or coordination issues</span>
+                    </div>
+                    <div class="warning-item">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <span>Nausea and vomiting</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch with our medical AI team</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Have questions about NeuroScan or need support? We're here to help.</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>support@neuroscan.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Medical AI Street<br>Healthcare District, HD 12345</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <h3>Send Message</h3>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-brain"></i> NeuroScan</h3>
+                    <p>Advanced AI-powered brain tumor detection system designed to assist medical professionals in early diagnosis and treatment planning.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#scanner">Brain Scanner</a></li>
+                        <li><a href="#prevention">Prevention</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Medical Disclaimer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> support@neuroscan.com</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 NeuroScan. All rights reserved. | Medical AI Technology</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Login to NeuroScan</h2>
+                <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            </div>
+            <form class="auth-form" id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" name="password" required>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="rememberMe" name="rememberMe">
+                    <label for="rememberMe">Remember me</label>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Login</button>
+                <div class="auth-links">
+                    <a href="#" onclick="closeModal('loginModal'); openModal('registerModal')">Don't have an account? Register</a>
+                    <a href="#">Forgot Password?</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Register for NeuroScan</h2>
+                <span class="close" onclick="closeModal('registerModal')">&times;</span>
+            </div>
+            <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <label for="registerName">Full Name</label>
+                    <input type="text" id="registerName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email</label>
+                    <input type="email" id="registerEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" name="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required>
+                </div>
+                <div class="form-group">
+                    <label for="profession">Profession</label>
+                    <select id="profession" name="profession" required>
+                        <option value="">Select your profession</option>
+                        <option value="doctor">Medical Doctor</option>
+                        <option value="radiologist">Radiologist</option>
+                        <option value="researcher">Medical Researcher</option>
+                        <option value="student">Medical Student</option>
+                        <option value="other">Other Healthcare Professional</option>
+                    </select>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                    <label for="agreeTerms">I agree to the Terms of Service and Privacy Policy</label>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Register</button>
+                <div class="auth-links">
+                    <a href="#" onclick="closeModal('registerModal'); openModal('loginModal')">Already have an account? Login</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Camera Modal -->
+    <div id="cameraModal" class="modal">
+        <div class="modal-content camera-modal">
+            <div class="modal-header">
+                <h2>Capture MRI Image</h2>
+                <span class="close" onclick="closeCameraModal()">&times;</span>
+            </div>
+            <div class="camera-section">
+                <video id="video" autoplay muted></video>
+                <canvas id="canvas" style="display: none;"></canvas>
+                <div class="camera-controls">
+                    <button class="btn btn-primary" onclick="captureImage()">
+                        <i class="fas fa-camera"></i> Capture
+                    </button>
+                    <button class="btn btn-secondary" onclick="closeCameraModal()">
+                        <i class="fas fa-times"></i> Cancel
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/model.js"></script>
+</body>
+</html>
